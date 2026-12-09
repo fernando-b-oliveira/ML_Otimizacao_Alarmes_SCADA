@@ -1,5 +1,7 @@
 # 🧠 Pipeline de ML & Otimização de Alarmes Industriais (SCADA)
 
+> **Status do Projeto:** Estudo exploratório e protótipo analítico em desenvolvimento (bases reais permanecem privadas). O objetivo é demonstrar a metodologia de investigação de causa raiz combinando telemetria, histórico de manutenção e variáveis climáticas.
+
 > **Repositório de Portfólio (Higienizado):** Pipeline analítico e de Machine Learning com nomenclatura de ativos, estações e endpoints anonimizados.
 
 ---
